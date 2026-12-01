@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Entyxo — The world's businesses. Connected." width="100%">
+  <img src="https://github.com/entyxo/.github/raw/main/profile/banner.png" alt="Entyxo — The world's businesses. Connected." width="100%">
 </p>
 
 **Entyxo is building the company intelligence infrastructure that brings corporate identities, ownership structures, business relationships and continuous change monitoring into one connected data platform.**
